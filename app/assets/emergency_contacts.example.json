@@ -1,0 +1,17 @@
+{
+  "user_name": "Your Name",
+  "medical_notes": "Optional allergies, blood group, or medical instructions",
+  "numbers": {
+    "national_emergency": "112",
+    "ambulance": "108",
+    "police": "100",
+    "fire": "101"
+  },
+  "contacts": [
+    {
+      "name": "Trusted Caregiver",
+      "phone": "+91-90000-00000",
+      "relationship": "Family"
+    }
+  ]
+}

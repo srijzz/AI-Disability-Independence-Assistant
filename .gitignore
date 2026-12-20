@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local offline models & runtime outputs
+app/assets/models/
+*.pt
+*.onnx
+*.wav
+app/assets/emergency_log.jsonl
+app/assets/emergency_contacts.local.json
+
